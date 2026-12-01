@@ -9,8 +9,8 @@
   en: 066f9812e4654a0e
   zh: 856d14e1884d4efe
 /tool-schema-catalog/tool-package-map:
-  en: 33ed054fe77b85bf
-  zh: 0f5b6c52ea523466
+  en: fdc1e58e7030b030
+  zh: d8cec25019030ba0
 /tool-schema-catalog/deepseek-ai-dsh-im:
   en: 707c35f0d3451baa
   zh: 707c35f0d3451baa
@@ -66,8 +66,17 @@
   en: bf4236607199d61e
   zh: 82f4f749dcabc89f
 /tool-schema-catalog/deepseek-ai-dsh-mcp-resources/read-mcp-resource:
-  en: 5d92c07fa062734f
-  zh: 2d6f0cb8116cf567
+  en: 02d86698dde20d77
+  zh: 109b5b41940846c4
+/tool-schema-catalog/deepseek-ai-dsh-experimental-browser-use-ego:
+  en: 8f2ee583c65b9190
+  zh: 8f2ee583c65b9190
+/tool-schema-catalog/deepseek-ai-dsh-experimental-browser-use-ego/ego-exec:
+  en: e88d920fdaccf784
+  zh: c6daf4283942af1a
+/tool-schema-catalog/deepseek-ai-dsh-experimental-browser-use-ego/ego-guide:
+  en: 755500f6312e6aa5
+  zh: efd5302cbdbbcd64
 /tool-schema-catalog/deepseek-ai-dsh-experimental-browser-use-stagehand-native:
   en: 19e7df8d692b4375
   zh: 19e7df8d692b4375

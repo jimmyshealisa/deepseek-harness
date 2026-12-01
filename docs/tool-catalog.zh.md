@@ -24,6 +24,7 @@
 | `@deepseek-ai/dsh-plugin-manager` | `plugin_manager` | `ctx.tools`, `ctx.pluginManager`, `ctx.sandboxPolicy` | `tool/call`, `tool/result`, `user/message` | - | - |
 | `@deepseek-ai/dsh-plugin-market` | `plugin_market` | `ctx.tools`, `ctx.pluginMarket` | `tool/call`, `tool/result` | - | - |
 | `@deepseek-ai/dsh-mcp-resources` | `list_mcp_resource_templates`, `list_mcp_resources`, `read_mcp_resource` | `ctx.tools`, `ctx.mcpResources` | `tool/call`, `tool/result` | - | - |
+| `@deepseek-ai/dsh-experimental-browser-use-ego` | `ego_exec`、`ego_guide` | `ctx.browserUse`、`ctx.agents`、`ctx.tools`、`ctx.systemPrompt` | `tool/call`、`tool/result` | - | - |
 | `@deepseek-ai/dsh-experimental-browser-use-stagehand-native` | `stagehand_act`、`stagehand_extract`、`stagehand_navigate`、`stagehand_observe`、`stagehand_screenshot`、`stagehand_tabs` | `ctx.browserUse`、`ctx.agents`、`ctx.tools`、`ctx.systemPrompt` | `tool/call`、`tool/result` | - | - |
 | `@deepseek-ai/dsh-tool-ask-user` | `ask_user_question` | `ctx.tools`、`ctx.userQuestions` | `tool/call`、`tool/result after an answer or timeout`、`late user/message` | - | ask_user_question 默认保持原有阻塞行为；设置 `mode: timed` 后才启用前台超时与 pending 结果，同时问题仍可回答；timed 模式内 `timeout: -1` 让本次调用无限期阻塞。 |
 | `@deepseek-ai/dsh-tool-registry-ptc` | `run_code` | `ctx.workingDirectory (Agent executions)`、`ctx.tools`、`ctx.ptcRuntime`、`ctx.systemPrompt` | `tool/call`、`one tool/ptc-dispatch-start + tool/ptc-dispatch pair per bridged sub-call`、`tool/result` | - | PTC 根注册表只向模型公开 run_code，并在生成的 TypeScript SDK 中声明其作用域提供的其他工具。程序绑定按提交顺序进入共享的受守卫工具流水线；并行安全的函数体最多重叠 maxParallelSubCalls 个，嵌套结果保持与外层程序关联。最终超时时间与 maxSubCallsPerMinute 决定调用总额度；超限会终止程序。 |
@@ -514,6 +515,63 @@ dsh-web-app bundle 以禁用行挂载本包；Web Session controller 负责激�
 ```
 
 来源： [`packages/mcp/mcp-resources/src/tools.ts`](../packages/mcp/mcp-resources/src/tools.ts)
+
+<a id="deepseek-aidsh-experimental-browser-use-ego"></a>
+
+## `@deepseek-ai/dsh-experimental-browser-use-ego`
+
+### `ego_exec`
+
+在当前 Session 隔离的 Ego Lite Task Space 中运行多步 JavaScript 自动化脚本。预绑定 task、page、attachScreenshot(targetPage?, options?) 以及 ego-browser 辅助函数。
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "script": {
+      "type": "string",
+      "description": "JavaScript snippet with top-level await. Pre-binds task, page, attachScreenshot(targetPage?, options?), console, and ego-browser helpers."
+    },
+    "takeOver": {
+      "default": false,
+      "description": "Resume control after task.handOff() once the user confirms manual steps are complete.",
+      "type": "boolean"
+    },
+    "claim": {
+      "default": false,
+      "description": "Reclaim the Task Space if it became user-owned.",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "script"
+  ],
+  "additionalProperties": false
+}
+```
+
+来源：[`packages/experimental/browser-use-ego/src/index.ts`](../packages/experimental/browser-use-ego/src/index.ts)
+
+### `ego_guide`
+
+从已安装的 Ego Lite 应用读取版本匹配的 ego-browser 使用指南，或查看特定 API 主题的帮助。
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "topic": {
+      "description": "Optional ego-browser help topic, such as \"page\", \"taskSpace\", or \"snapshot\". Omit to read the full skill guide.",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
+```
+
+来源：[`packages/experimental/browser-use-ego/src/index.ts`](../packages/experimental/browser-use-ego/src/index.ts)
 
 <a id="deepseek-aidsh-experimental-browser-use-stagehand-native"></a>
 

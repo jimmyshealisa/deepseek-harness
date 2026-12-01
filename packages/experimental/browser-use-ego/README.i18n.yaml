@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/browser-use-ego/README.md
+/:
+  en: 4dca3c088799bc9d
+  zh: dca973e8df42d758
+/deepseek-ai-dsh-experimental-browser-use-ego:
+  en: aca5d565810636e2
+  zh: 7d4155f5b1ccb803
+/deepseek-ai-dsh-experimental-browser-use-ego/summary:
+  en: 59407cd15696203d
+  zh: 83c63ae859b2aa3f
+/deepseek-ai-dsh-experimental-browser-use-ego/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: a949126695843224
+/deepseek-ai-dsh-experimental-browser-use-ego/use-this-package:
+  en: 772a593eea0d655e
+  zh: df18f0b876f996cf
+/deepseek-ai-dsh-experimental-browser-use-ego/use-this-package/minimal-configuration:
+  en: ae505dbdedf52f62
+  zh: f6f6a1c72383ebd2
+/deepseek-ai-dsh-experimental-browser-use-ego/use-this-package/verification:
+  en: 4954ad06ef96aff4
+  zh: ab821cd93c776058
+/deepseek-ai-dsh-experimental-browser-use-ego/understand-the-implementation:
+  en: 349a462862b05401
+  zh: 90fdf7c99f34f9cb
+/deepseek-ai-dsh-experimental-browser-use-ego/further-exploration:
+  en: ba17ec75dbc28c0e
+  zh: a55495efdf109f62
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/browser-guidance:
+  en: db27706a7478c425
+  zh: d36d746cf60e56c4
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/browser-guidance/what-the-model-sees:
+  en: c76eeb849a7dcc9d
+  zh: cf470669ad41312a
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/browser-guidance/what-the-model-sees/browser-guidance-text:
+  en: d618f1a8fcd2f9b4
+  zh: a2c8620646573b9f
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/browser-guidance/token-effect:
+  en: 54fb52d906a0ed1d
+  zh: d5c66ee49268cc0f
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/browser-guidance/kv-cache-effect:
+  en: 8b85590b83e40fc0
+  zh: 7fdd3f1aeac37c30
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/ego-lite-browser-tools-and-results:
+  en: 9d04310e7b53a014
+  zh: 9dad3208c2eb22d0
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/ego-lite-browser-tools-and-results/what-the-model-sees:
+  en: 473c8fda9e750b44
+  zh: bcd4e8d279204b96
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/ego-lite-browser-tools-and-results/token-effect:
+  en: 5e374b23cf700f6b
+  zh: c210eb8ba5e80d88
+/deepseek-ai-dsh-experimental-browser-use-ego/model-experience/ego-lite-browser-tools-and-results/kv-cache-effect:
+  en: 40783657bf334554
+  zh: dd0532dd4cadc572
+/deepseek-ai-dsh-experimental-browser-use-ego/known-limitations-and-deferred-work:
+  en: 4fbcc5805a6f824c
+  zh: 88bfbf3206d038c4
+/deepseek-ai-dsh-experimental-browser-use-ego/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

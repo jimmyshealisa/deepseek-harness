@@ -56,6 +56,7 @@ kind: "package-reference"
 - [Playwright MCP 提供方](../../experimental/browser-use-playwright-mcp/README.zh.md) — Playwright 浏览器工具。
 - [Chrome DevTools MCP 提供方](../../experimental/browser-use-chrome-devtools-mcp/README.zh.md) — Chromium 检查与控制。
 - [Stagehand 提供方](../../experimental/browser-use-stagehand-native/README.zh.md) — 支持 AI（人工智能）辅助的原生浏览器操作。
+- [Ego Lite 提供方](../../experimental/browser-use-ego/README.zh.md) — 每 Session 隔离的 Ego Lite Task Space 脚本自动化与截图。
 
 -----
 

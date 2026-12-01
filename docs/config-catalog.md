@@ -1390,6 +1390,37 @@ export type Config = BrowserMcpConfig
 ```
 <!-- END GENERATED config-catalog:@deepseek-ai/dsh-experimental-browser-use-chrome-devtools-mcp -->
 
+<!-- BEGIN GENERATED config-catalog:@deepseek-ai/dsh-experimental-browser-use-ego -->
+<a id="deepseek-aidsh-experimental-browser-use-ego"></a>
+
+## `@deepseek-ai/dsh-experimental-browser-use-ego`
+
+- `inject`: `browserUse` · `agents` · `tools` · `systemPrompt`
+- `source`: [`packages/experimental/browser-use-ego/src/index.ts:28`](../packages/experimental/browser-use-ego/src/index.ts)
+
+```ts config-catalog
+/** Profile-owned Ego Lite CLI, Task Space, timeout, and output bounds. */
+export interface Config {
+  /** Ego Lite `ego-browser` executable name or absolute host path; defaults to the installed macOS helper or `ego-browser` on PATH. */
+  executablePath?: string
+  /** Optional Ego Lite browser profile id selected when creating each Session's Task Space. */
+  profileId?: string
+  /** Prefix for Task Space display names created for live Sessions. */
+  spaceNamePrefix?: string
+  /** Close a Session's owned Task Space when that live Session or provider is disposed. */
+  closeSpaceOnDispose?: boolean
+  /** Deadline in milliseconds for one `ego-browser` invocation. */
+  operationTimeoutMs?: number
+  /** Deadline in milliseconds for closing an owned Task Space during teardown. */
+  shutdownGraceMs?: number
+  /** Maximum UTF-8 bytes captured per stream and returned in one tool text block. */
+  maxOutputBytes?: number
+  /** Maximum screenshots admitted from one `ego_exec` call. */
+  maxScreenshotsPerCall?: number
+}
+```
+<!-- END GENERATED config-catalog:@deepseek-ai/dsh-experimental-browser-use-ego -->
+
 <!-- BEGIN GENERATED config-catalog:@deepseek-ai/dsh-experimental-browser-use-playwright-mcp -->
 <a id="deepseek-aidsh-experimental-browser-use-playwright-mcp"></a>
 

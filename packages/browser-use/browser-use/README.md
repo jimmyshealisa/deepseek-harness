@@ -56,6 +56,7 @@ One private name owns the slot. Cordis effects remove contributions when their p
 - [Playwright MCP provider](../../experimental/browser-use-playwright-mcp/README.md) — Playwright browser tools.
 - [Chrome DevTools MCP provider](../../experimental/browser-use-chrome-devtools-mcp/README.md) — Chromium inspection and control.
 - [Stagehand provider](../../experimental/browser-use-stagehand-native/README.md) — native browser operations with AI assistance.
+- [Ego Lite provider](../../experimental/browser-use-ego/README.md) — per-Session Ego Lite Task Space scripting and screenshots.
 
 -----
 

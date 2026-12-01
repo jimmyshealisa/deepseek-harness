@@ -1,0 +1,10 @@
+version: 1
+scenario: browser-use-ego
+profile: headless
+composition: browser-use-ego
+recording: authored
+header:
+  class: browser-use-ego
+  pin: true
+replay:
+  override: true
